@@ -164,6 +164,7 @@ export default function CustomerPage() {
               </Link>
 
               <Link
+<<<<<<< HEAD
                 href="/user/profile"
                 onClick={() => setSidebarOpen(false)}
                 className="flex items-center gap-3 rounded-md px-4 py-3 text-sm font-semibold text-white/70 hover:bg-white/10 transition"
@@ -173,6 +174,8 @@ export default function CustomerPage() {
               </Link>
 
               <Link
+=======
+>>>>>>> 704b3c221c69096f2ce18d74490131a98002e8ab
                 href="#"
                 onClick={() => setSidebarOpen(false)}
                 className="flex items-center gap-3 rounded-md px-4 py-3 text-sm font-semibold text-white/70 hover:bg-white/10 transition"
